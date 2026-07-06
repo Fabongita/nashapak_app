@@ -1,6 +1,5 @@
 ### Nashapak
 
-cute niya
 
 ### Installation
 
